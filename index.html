@@ -281,6 +281,11 @@ h2 .free{font-size:.68rem;margin-inline-start:12px;vertical-align:middle}
 @keyframes flip{from{transform:rotateY(90deg) scale(.5);opacity:0}}
 @keyframes pop{from{transform:scale(0)}}
 .pls:empty{display:none}
+.live .n{display:inline-block;min-width:1ch;margin-inline-end:.3em;font-weight:800;font-variant-numeric:tabular-nums;color:var(--fg)}
+.live .n.up{animation:nup .45s cubic-bezier(.2,.9,.3,1.2)}
+.live .n.dn{animation:ndn .45s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes nup{from{opacity:0;transform:translateY(9px)}}
+@keyframes ndn{from{opacity:0;transform:translateY(-9px)}}
 </style>
 </head>
 <body>
@@ -372,6 +377,7 @@ h2 .free{font-size:.68rem;margin-inline-start:12px;vertical-align:middle}
         soc      reseaux sociaux : [["gh","GitHub","https://github.com/toi"],["in","LinkedIn","https://..."]]
                  codes : vc (vCard)  gh  in  ig  tt  tg (Telegram)  dc (Discord)
                  -> pour en supprimer un : efface sa paire [...]  / pour en ajouter : copie une paire
+        agents   nombre de base d "agents online" : il monte et descend tout seul (de base-2 a base+3)
         free:1        badge vert FREE sur la carte et dans le panneau
         verified:1    badge verifie bleu a cote du role (ex : ATLAS)
         iconsOnly:1   plateformes affichees en simples icones (sans le nom)
@@ -463,7 +469,7 @@ en:{h1:"Five projects. One Wolf.",sub:"Pick a profile to explore it.",theme:"Swi
  skilliq:{tag:"Learn a skill, step by step.",desc:"SKILLIQ is here for you with structured courses, curated playlists, and masterclasses from skilled educators all around the world."},
  fikralab:{tag:"Your Digital Workspace",desc:"All your tools, one platform."},
  secretarea:{tag:"The Ultimate Digital Hub",desc:"Bridging the digital world by bringing online content and resources together in one place."},
- webnary:{role:"Web + Dictionary",name:"WEBNARY",tag:"Explore WEBNARY, the directory of digital possibilities.",desc:"Master cybersecurity, AI, and coding with interactive roadmaps, tools, and curated books."},
+ webnary:{name:"WEBNARY",tag:"Web + Dictionary",desc:"Webnary is a web dictionary that brings all the resources on the web together in one place."},
  next:{name:"NEXT",role:"Under construction",tag:"A new project is being built.",desc:"AI agents are assembling the next branch of the tree right now. Nothing is announced yet: keep an eye on this branch.",chips:["Building…","Agents at work","Not announced"],cta:"Follow the build",live:"agents building",ticks:["drafting the roadmap","scaffolding the first screens","reviewing the prototype","gathering references","saving the context","wiring the integrations"]}},
 /* ----- FRANCAIS ----- */
 fr:{h1:"Cinq projets. Un seul Wolf.",sub:"Choisis un profil pour l’explorer.",theme:"Changer de thème",agents:"agents actifs",soon:"bientôt",child:"Un projet d’ATLAS",open:"Ouvrir {n}",enter:"Entrer dans {n}",
@@ -471,7 +477,7 @@ fr:{h1:"Cinq projets. Un seul Wolf.",sub:"Choisis un profil pour l’explorer.",
  skilliq:{tag:"Apprendre une compétence, pas à pas.",desc:"SKILLIQ est là pour vous avec des cours structurés, des playlists sélectionnées et des masterclasses d’éducateurs qualifiés du monde entier."},
  fikralab:{tag:"Votre espace de travail digital",desc:"Tous vos outils, une seule plateforme."},
  secretarea:{tag:"Le hub digital ultime",desc:"Relier le monde digital en réunissant contenus et ressources en ligne au même endroit."},
- webnary:{role:"Web + Dictionary",name:"WEBNARY",tag:"Explorez WEBNARY, l’annuaire des possibilités digitales.",desc:"Maîtrisez la cybersécurité, l’IA et le code avec des feuilles de route interactives, des outils et des livres sélectionnés."},
+ webnary:{name:"WEBNARY",tag:"Web + Dictionary",desc:"Webnary est un dictionnaire du web : toutes les ressources du web réunies au même endroit."},
  next:{name:"NEXT",role:"En construction",tag:"Un nouveau projet est en train de naître.",desc:"Des agents IA assemblent en ce moment la prochaine branche de l’arbre. Rien n’est encore annoncé : garde un œil sur cette branche.",chips:["En build…","Agents au travail","Pas encore annoncé"],cta:"Suivre la construction",live:"agents en train de construire",ticks:["rédige la feuille de route","pose les premiers écrans","relit le prototype","rassemble les références","sauvegarde le contexte","branche les intégrations"]}},
 /* ----- ESPANOL ----- */
 es:{h1:"Cinco proyectos. Un solo Wolf.",sub:"Elige un perfil para explorarlo.",theme:"Cambiar tema",agents:"agentes activos",soon:"próximamente",child:"Un proyecto de ATLAS",open:"Abrir {n}",enter:"Entrar en {n}",
@@ -479,7 +485,7 @@ es:{h1:"Cinco proyectos. Un solo Wolf.",sub:"Elige un perfil para explorarlo.",t
  skilliq:{tag:"Aprende una habilidad, paso a paso.",desc:"SKILLIQ está aquí para ti con cursos estructurados, listas de reproducción seleccionadas y clases magistrales de educadores expertos de todo el mundo."},
  fikralab:{tag:"Tu espacio de trabajo digital",desc:"Todas tus herramientas, una sola plataforma."},
  secretarea:{tag:"El centro digital definitivo",desc:"Conectando el mundo digital al reunir contenidos y recursos en línea en un solo lugar."},
- webnary:{role:"Web + Dictionary",name:"WEBNARY",tag:"Explora WEBNARY, el directorio de posibilidades digitales.",desc:"Domina la ciberseguridad, la IA y la programación con hojas de ruta interactivas, herramientas y libros seleccionados."},
+ webnary:{name:"WEBNARY",tag:"Web + Dictionary",desc:"Webnary es un diccionario web: todos los recursos de la web reunidos en un solo lugar."},
  next:{name:"NEXT",role:"En construcción",tag:"Está naciendo un nuevo proyecto.",desc:"Agentes de IA están montando ahora mismo la próxima rama del árbol. Aún no hay nada anunciado: no pierdas de vista esta rama.",chips:["Construyendo…","Agentes trabajando","Aún sin anunciar"],cta:"Seguir la construcción",live:"agentes construyendo",ticks:["redacta la hoja de ruta","monta las primeras pantallas","revisa el prototipo","reúne referencias","guarda el contexto","conecta las integraciones"]}},
 /* ----- ARABE (ecrit de droite a gauche automatiquement) ----- */
 ar:{h1:"خمسة مشاريع. ذئب واحد.",sub:"اختر ملفًا لاستكشافه.",theme:"تغيير المظهر",agents:"وكلاء نشطون",soon:"قريبًا",child:"مشروع من ATLAS",open:"افتح {n}",enter:"ادخل إلى {n}",
@@ -487,7 +493,7 @@ ar:{h1:"خمسة مشاريع. ذئب واحد.",sub:"اختر ملفًا لاس
  skilliq:{tag:"تعلّم مهارة خطوة بخطوة.",desc:"SKILLIQ معك بدورات منظمة وقوائم تشغيل مختارة ودروس متقدمة من مدرّسين مهرة من كل أنحاء العالم."},
  fikralab:{tag:"مساحة عملك الرقمية",desc:"كل أدواتك في منصة واحدة."},
  secretarea:{tag:"المركز الرقمي المتكامل",desc:"نربط العالم الرقمي بجمع المحتوى والموارد الإلكترونية في مكان واحد."},
- webnary:{role:"Web + Dictionary",name:"WEBNARY",tag:"اكتشف WEBNARY، دليل الإمكانيات الرقمية.",desc:"أتقن الأمن السيبراني والذكاء الاصطناعي والبرمجة عبر خرائط طريق تفاعلية وأدوات وكتب مختارة."},
+ webnary:{name:"WEBNARY",tag:"Web + Dictionary",desc:"Webnary هو قاموس الويب: كل موارد الويب في مكان واحد."},
  next:{name:"القادم",role:"قيد البناء",tag:"مشروع جديد يولد الآن.",desc:"وكلاء الذكاء الاصطناعي يبنون الآن الفرع التالي من الشجرة. لم يُعلن عن شيء بعد، فابقَ قريبًا من هذا الفرع.",chips:["قيد البناء…","الوكلاء يعملون","لم يُعلن بعد"],cta:"تابع عملية البناء",live:"وكلاء يبنون الآن",ticks:["يكتب خارطة الطريق","يبني الشاشات الأولى","يراجع النموذج الأولي","يجمع المراجع","يحفظ السياق","يربط التكاملات"]}}
 };
 /* LOGS : lignes du mini terminal d agents, [nom de l agent, phrase]. Noms d agents : planner coder critic research memory tools */
@@ -578,9 +584,19 @@ function render(){
   <div class="pls">${p.plat?p.plat.map(q=>plat(p,q)).join(""):(x.chips||[]).map(c=>`<span class="pl">${c.replace(/^\{(\w+)\}/,(m,k)=>`<svg class="ic cw" aria-hidden="true"><use href="#${k}"/></svg>`)}</span>`).join("")}</div>${p.id==="next"?'<div class="bld" aria-hidden="true"><i></i></div>':""}
   <div class="row"><a class="cta" href="${p.url}">${x.cta||(p.king?t.enter:t.open).replace("{n}",p.name)}<svg class="ic"><use href="#ar"/></svg></a><div class="soc">${p.soc.map(([k,n,u])=>`<a href="${u}"${u[0]!=="#"?' target="_blank" rel="noopener"':""} aria-label="${p.name} — ${n}" title="${n}"><svg class="ic"><use href="#${k}"/></svg></a>`).join("")}</div></div>
   <div class="feed" id="feed" aria-hidden="true"></div>
-  <p class="live"><i></i>${p.agents} ${x.live||t.agents}</p>`;
-  feedInit();
+  <p class="live" aria-live="off"><i></i><span><b class="n" id="agn">${p.agents}</b>${x.live||t.agents}</span></p>`;
+  agN=p.agents;feedInit();
 }
+/* nombre d agents en ligne : varie en direct (marche aleatoire autour de la valeur "agents" du projet) */
+let agN=0;
+function agentsStep(){
+  const el=$("#agn");if(!el)return;
+  const base=P.find(x=>x.id===cur).agents,lo=Math.max(1,base-2),hi=base+3;
+  let n=agN+(Math.random()<.5?-1:1);if(n<lo||n>hi)n=agN+(agN<=lo?1:-1);
+  if(n===agN)return;
+  el.className="n "+(n>agN?"up":"dn");agN=n;el.textContent=n
+}
+(function agLoop(){setTimeout(()=>{if(!RM&&!document.hidden)agentsStep();agLoop()},1600+Math.random()*1800)})();
 /* mini terminal d agents */
 let fi=0;
 const feedLines=p=>{const t=T[lang];return p.id==="next"?t.next.ticks.map((q,i)=>[HUB[i],q]):((LOGS[lang]||{})[p.id]||[])};
